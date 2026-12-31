@@ -1,0 +1,15 @@
+# Secrets
+.env
+
+# Java
+backend/target/
+
+# Node
+node_modules/
+frontend/dist/
+
+# Editors and OS
+.idea/
+.vscode/
+*.iml
+.DS_Store

@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: pantrypicks
+
+# Serve Actuator under /api so the health check goes through the same
+# /api proxy as the rest of the app. Only expose health for now.
+management:
+  endpoints:
+    web:
+      base-path: /api
+      exposure:
+        include: health
