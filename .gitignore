@@ -13,3 +13,6 @@ frontend/dist/
 .vscode/
 *.iml
 .DS_Store
+
+# Local notes for Claude Code
+CLAUDE.md
