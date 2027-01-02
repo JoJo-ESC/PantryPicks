@@ -1,6 +1,16 @@
 spring:
   application:
     name: pantrypicks
+  # Defaults for running locally against the Compose database. Docker Compose
+  # overrides these, and the password always comes from SPRING_DATASOURCE_PASSWORD.
+  datasource:
+    url: jdbc:postgresql://localhost:5432/pantrypicks
+    username: pantrypicks
+  jpa:
+    # Flyway owns the schema; Hibernate only checks that the entities match it.
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
 
 # Serve Actuator under /api so the health check goes through the same
 # /api proxy as the rest of the app. Only expose health for now.
